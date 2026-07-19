@@ -1,0 +1,59 @@
+[
+  {
+    "id": "p-101",
+    "title": "120 kW Hospital Rooftop",
+    "category": "Commercial",
+    "location": "Kottayam",
+    "capacity": "120 kW",
+    "year": "2025",
+    "description": "High-visibility rooftop installation designed to reduce operating expense and support critical loads.",
+    "highlight": "Net-metered savings model",
+    "overview": "A rooftop plant designed for dependable daytime offset on a high-consumption healthcare site. The layout prioritizes clean routing, service access, and low visual clutter.",
+    "scope": ["Roof survey and layout", "Module mounting and wiring", "Testing and commissioning", "Monitoring-ready handover"],
+    "specs": ["120 kW AC capacity", "Commercial rooftop", "Monitoring enabled"],
+    "gallery": [
+      "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "p-102",
+    "title": "40 kW School Campus",
+    "category": "Institutional",
+    "location": "Kochi",
+    "capacity": "40 kW",
+    "year": "2025",
+    "description": "Clean rooftop design with strong safety detailing and low-maintenance operation.",
+    "highlight": "Quiet, low-profile installation",
+    "overview": "Installed for a school environment where reliability, safety, and minimal disruption mattered just as much as generation output.",
+    "scope": ["Safety-focused installation", "Low-profile structure", "Commissioning and handover", "Operations briefing"],
+    "specs": ["40 kW AC capacity", "Institutional rooftop", "Low-maintenance design"],
+    "gallery": [
+      "https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "image": "https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "p-103",
+    "title": "8 kW Villa System",
+    "category": "Residential",
+    "location": "Trivandrum",
+    "capacity": "8 kW",
+    "year": "2024",
+    "description": "A modern residential plant with aesthetic roof alignment and monitoring-ready inverter setup.",
+    "highlight": "Family bill reduction",
+    "overview": "A compact rooftop system for a family home, tuned to preserve roof aesthetics while giving the homeowner clear visibility into savings and generation.",
+    "scope": ["Compact system design", "Aesthetic roof alignment", "Inverter setup and testing", "User guidance"],
+    "specs": ["8 kW AC capacity", "Residential rooftop", "App monitoring ready"],
+    "gallery": [
+      "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "image": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=80"
+  }
+]
